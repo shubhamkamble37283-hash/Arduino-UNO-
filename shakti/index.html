@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f1f2ed">
+  <title>SHAKTI AI — Motion Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2317171a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='%23c8f04a'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="app-page">
+  <header class="shell topbar">
+    <a class="brand" href="../">
+      <span class="brand-mark">S</span>
+      <span>SHAKTI AI</span>
+    </a>
+    <a class="back-link" href="../">← All apps</a>
+  </header>
+
+  <main class="shell dashboard">
+    <aside class="side-panel">
+      <span class="app-number">ARDUINO UNO / MPU6050</span>
+      <h2>Motion console</h2>
+      <p>Connect your board, or explore the live demo while you set up the sensor.</p>
+      <div class="status-row"><span class="status-dot" id="statusDot"></span><span id="statusText">Demo mode</span></div>
+      <div class="control-stack">
+        <button class="control primary" id="connectButton">Connect Arduino</button>
+        <button class="control" id="demoButton">Restart demo</button>
+      </div>
+    </aside>
+
+    <section class="main-panel">
+      <div class="metrics">
+        <article class="metric"><span>Pitch</span><strong id="pitchValue">0.0°</strong><small>Forward / back</small></article>
+        <article class="metric"><span>Roll</span><strong id="rollValue">0.0°</strong><small>Left / right</small></article>
+        <article class="metric"><span>Motion</span><strong id="motionValue">0.02g</strong><small id="motionState">Stable</small></article>
+      </div>
+      <article class="panel visual-panel">
+        <div class="panel-title"><h3>Orientation</h3><span class="live" id="liveLabel">LIVE DEMO</span></div>
+        <div class="orientation-stage">
+          <div class="board" id="board"><div class="board-chip"></div></div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
