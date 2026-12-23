@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <meta name="description" content="SHAKTI AI and Rock 3D — free Arduino intelligence and gyroscope game apps.">
+  <title>SHAKTI — Free AI & Gyroscope Apps</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2317171a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='%23c8f04a'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="./" aria-label="SHAKTI home">
+      <span class="brand-mark">S</span>
+      <span>SHAKTI</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a class="pill lime nav-cta" href="#apps">Get apps</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shell hero" id="about">
+      <div>
+        <div class="eyebrow">Open hardware studio</div>
+        <h1>Small tech.<br><span>Big movement.</span></h1>
+        <p class="hero-copy">Two free experiences built around Arduino, motion sensing and playful 3D interaction — from live sensor data to a gyro-controlled world.</p>
+        <div class="hero-actions">
+          <a class="pill" href="#apps">Explore apps <span aria-hidden="true">↓</span></a>
+          <a class="pill light" href="shakti/">Open SHAKTI AI</a>
+        </div>
+      </div>
+      <div class="orbit-card" aria-label="Interactive motion artwork">
+        <div class="orbit-tag one">MPU6050 / LIVE</div>
+        <div class="orb"></div>
+        <div class="orbit-tag two">3D / GYRO</div>
+      </div>
+    </section>
+
+    <section class="shell apps" id="apps">
+      <div class="section-heading">
+        <h2>Choose an app</h2>
+        <p>Free to use in a modern browser. No account required.</p>
+      </div>
+      <div class="app-grid">
+        <article class="app-card">
+          <div class="app-card-copy">
+            <span class="app-number">01 / ARDUINO</span>
+            <h3>SHAKTI AI</h3>
+            <p>Connect an Arduino UNO with an MPU6050, read motion data, and visualize pitch and roll from your browser.</p>
+            <a class="pill lime" href="shakti/">Launch app <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="app-preview shakti-preview">
+            <div class="phone"><div class="mini-chart"></div></div>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-card-copy">
+            <span class="app-number">02 / 3D GAME</span>
+            <h3>Rock 3D</h3>
+            <p>Navigate a floating rock world with your phone gyroscope or keyboard. Collect energy, avoid hazards and chase a high score.</p>
+            <a class="pill" href="game/">Play free <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="app-preview game-preview"><div class="game-cube"></div></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <strong>SHAKTI Studio</strong>
+    <span>Built for Arduino UNO · MPU6050 · Mobile motion</span>
+  </footer>
+</body>
+</html>
